@@ -1,0 +1,7 @@
+Coloque aqui as gravações, com estes nomes:
+
+01-cardigan.mp3
+02-cai-cai-balao.mp3
+03-lindo-es-so-quero-ver-voce.mp3
+
+Quando o arquivo existir, o player aparece no lugar de "gravação em breve".
