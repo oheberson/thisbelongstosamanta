@@ -27,7 +27,7 @@ body {
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "SpecialElite", "Courier New", monospace;
 }
 
 .logo-wrap {
@@ -99,6 +99,7 @@ body {
 
 .song-title {
   margin: 0;
+  font-family: "SpecialElite", "Courier New", monospace;
   font-size: 1.15rem;
   font-weight: normal;
   line-height: 1.3;
@@ -107,6 +108,7 @@ body {
 .song-artist {
   margin: 0.2rem 0 0;
   color: var(--muted);
+  font-family: "SpecialElite", "Courier New", monospace;
   font-size: 0.92rem;
 }
 
